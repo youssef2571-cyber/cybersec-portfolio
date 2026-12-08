@@ -33,6 +33,9 @@ Ce dossier regroupe les preuves d'investigation Splunk sur l'environnement Detec
 
 ### 3. Horloge, sessions et tableau de bord
 
+* **Sessions (`6005`, `6006`, `1074` — 42 lignes, vue « 50 per page »)** :
+  ![Sessions système](./04_sessions.png)
+
 * **Horloge système (`Kernel-General` et `Time-Service` sur WIN10)** :
   ![Horloge system log](./04_horloge_system_log.png)
 
@@ -42,9 +45,7 @@ Ce dossier regroupe les preuves d'investigation Splunk sur l'environnement Detec
 * **Dashboard complet (tous les panneaux visibles)** :
   ![Dashboard santé ingestion](./06_dashboard.png)
 
-> **Notes :**
-> * `04_sessions.png` (*6005, 6006, 1074 — 42 lignes, passer à « 50 per page »*) n'est pas encore présent dans le dépôt.
-> * Export XML du dashboard : [`../splunk/sante_ingestion.xml`](../splunk/sante_ingestion.xml) (également copié localement sous [`./sante_ingestion.xml`](./sante_ingestion.xml)).
+> **Note :** Export XML du dashboard : [`../splunk/sante_ingestion.xml`](../splunk/sante_ingestion.xml) (également copié localement sous [`./sante_ingestion.xml`](./sante_ingestion.xml)).
 
 ---
 
@@ -61,7 +62,7 @@ Ce dossier regroupe les preuves d'investigation Splunk sur l'environnement Detec
 | `03_rafales_par_minute.png` | DC 14:41–14:43, WIN10 14:44–14:45 | Prête |
 | `03_relecture_toutes_sources.png` | Événements de plus d'un jour indexés le 03/12 entre 14:30 et 15:00, toutes sources (`All time`) | Manquante |
 | `04_temps_apres_indexation.png` | 3 165 événements WIN10 | Prête |
-| `04_sessions.png` | 6005, 6006, 1074 (42 lignes, passer à « 50 per page ») | Manquante |
+| `04_sessions.png` | 6005, 6006, 1074 (42 lignes, vue « 50 per page ») | Présente |
 | `04_horloge_system_log.png` | `Kernel-General` et `Time-Service` sur WIN10 | Prête |
 | `06_dashboard.png` | Dashboard complet, tous les panneaux visibles | Présente (à vérifier) |
 | `../splunk/sante_ingestion.xml` | Export du dashboard (`Edit → Source`) | Présente |
