@@ -1,6 +1,3 @@
-# Preuves à joindre avant de publier
-
-Règle : pas de preuve, pas d'affirmation. Une capture dont le chiffre diffère du texte corrige le texte, pas l'inverse.
 
 | Fichier | Contenu | Statut |
 |---|---|---|
