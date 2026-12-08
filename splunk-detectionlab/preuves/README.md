@@ -29,8 +29,6 @@ Ce dossier regroupe les preuves d'investigation Splunk sur l'environnement Detec
 * **Rafales par minute (DC 14:41–14:43, WIN10 14:44–14:45)** :
   ![Rafales par minute](./03_rafales_par_minute.png)
 
-> **Note :** `03_relecture_toutes_sources.png` (*événements de plus d'un jour indexés le 03/12 entre 14:30 et 15:00, toutes sources — « All time »*) n'est pas encore présent dans le dépôt.
-
 ### 3. Horloge, sessions et tableau de bord
 
 * **Sessions (`6005`, `6006`, `1074` — 42 lignes, vue « 50 per page »)** :
@@ -60,7 +58,6 @@ Ce dossier regroupe les preuves d'investigation Splunk sur l'environnement Detec
 | `03_doublons_au_07-12.png` | Mêmes doublons au 07/12 | Prête |
 | `03_histogramme_indexation.png` | 14 740 événements à 14:00 | Prête |
 | `03_rafales_par_minute.png` | DC 14:41–14:43, WIN10 14:44–14:45 | Prête |
-| `03_relecture_toutes_sources.png` | Événements de plus d'un jour indexés le 03/12 entre 14:30 et 15:00, toutes sources (`All time`) | Manquante |
 | `04_temps_apres_indexation.png` | 3 165 événements WIN10 | Prête |
 | `04_sessions.png` | 6005, 6006, 1074 (42 lignes, vue « 50 per page ») | Présente |
 | `04_horloge_system_log.png` | `Kernel-General` et `Time-Service` sur WIN10 | Prête |
