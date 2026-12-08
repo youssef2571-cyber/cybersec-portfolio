@@ -53,7 +53,7 @@ Ce dossier regroupe les preuves d'investigation Splunk sur l'environnement Detec
 | :--- | :--- | :--- |
 | `01_sysmon_rex.png` | EventID Sysmon par hôte (39 lignes) | Prête |
 | `01_sysmon_ids_tous_hotes.png` | 13 identifiants au total, aucun 7 ni 10 | Prête |
-| `02_chaine_processus.png` | Chaîne `svchost` → `winrshost` → `cmd` → `hostname` | Présente (à vérifier) |
+| `02_chaine_processus.png` | Chaîne `svchost` → `winrshost` → `cmd` → `hostname` | Présente  |
 | `03_doublons_par_hote.png` | Doublons bornés au 03/12 14:49 | Prête |
 | `03_doublons_au_07-12.png` | Mêmes doublons au 07/12 | Prête |
 | `03_histogramme_indexation.png` | 14 740 événements à 14:00 | Prête |
@@ -61,5 +61,5 @@ Ce dossier regroupe les preuves d'investigation Splunk sur l'environnement Detec
 | `04_temps_apres_indexation.png` | 3 165 événements WIN10 | Prête |
 | `04_sessions.png` | 6005, 6006, 1074 (42 lignes, vue « 50 per page ») | Présente |
 | `04_horloge_system_log.png` | `Kernel-General` et `Time-Service` sur WIN10 | Prête |
-| `06_dashboard.png` | Dashboard complet, tous les panneaux visibles | Présente (à vérifier) |
+| `06_dashboard.png` | Dashboard complet, tous les panneaux visibles | Présente  |
 | `../splunk/sante_ingestion.xml` | Export du dashboard (`Edit → Source`) | Présente |
