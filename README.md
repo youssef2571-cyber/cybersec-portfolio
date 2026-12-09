@@ -105,12 +105,7 @@ Orchestrates Nmap, whois, WhatWeb, dig, curl and Nikto, analyzes the output with
 | 📐 Machine learning fundamentals | Regression and softmax from scratch | Python, NumPy | [MACHINE LEARNING](./MACHINE%20LEARNING) |
  
 ---
- 
-## 📈 GitHub Activity
- 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=youssef2571-cyber&show_icons=true&theme=default)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=youssef2571-cyber&layout=compact)
- 
+
 ---
  
 ## 📬 Contact
